@@ -1,0 +1,26 @@
+{
+  "active_profile": "default",
+  "profiles": [
+    {
+      "name": "default",
+      "brightness": 0.8,
+      "contrast": 0.7,
+      "vibrance": 1.0,
+      "gamma": 0.5
+    },
+    {
+      "name": "valorant",
+      "brightness": 0.8,
+      "contrast": 0.7,
+      "vibrance": 1.0,
+      "gamma": 0.5
+    },
+    {
+      "name": "monochrome",
+      "brightness": 0.5,
+      "contrast": 0.5,
+      "vibrance": 0.0,
+      "gamma": 0.5
+    }
+  ]
+}

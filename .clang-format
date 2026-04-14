@@ -1,0 +1,6 @@
+BasedOnStyle: Google
+
+SortIncludes: Never
+AccessModifierOffset: -2
+AllowShortFunctionsOnASingleLine: Empty
+UseTab: Never
